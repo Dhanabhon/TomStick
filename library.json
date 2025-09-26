@@ -1,0 +1,75 @@
+{
+  "name": "TomStick",
+  "version": "1.1.0",
+  "description": "Comprehensive Arduino library for precise joystick control with directional detection and customizable dead zones. Features 8-direction detection, automatic calibration, customizable dead zones, and comprehensive documentation.",
+  "keywords": [
+    "joystick",
+    "analog",
+    "control",
+    "direction",
+    "input",
+    "gaming",
+    "robotics",
+    "sensor",
+    "arduino",
+    "esp32",
+    "esp8266"
+  ],
+  "authors": [
+    {
+      "name": "Tom Dhanabhon",
+      "email": "info@dhanabhon.com",
+      "url": "https://dhanabhon.com",
+      "maintainer": true
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Dhanabhon/TomStick.git"
+  },
+  "homepage": "https://github.com/Dhanabhon/TomStick",
+  "license": "MIT",
+  "frameworks": [
+    "arduino",
+    "espidf"
+  ],
+  "platforms": [
+    "atmelavr",
+    "atmelsam",
+    "espressif8266",
+    "espressif32",
+    "teensy",
+    "ststm32",
+    "nordicnrf52",
+    "raspberrypi"
+  ],
+  "headers": "TomStick.h",
+  "examples": [
+    {
+      "name": "BasicControl",
+      "base": "examples/BasicControl.ino",
+      "description": "Basic example showing axis value reading with calibration"
+    },
+    {
+      "name": "BasicDirectionalControl",
+      "base": "examples/BasicDirectionalControl.ino",
+      "description": "Simple directional detection example"
+    },
+    {
+      "name": "AdvancedControl",
+      "base": "examples/AdvancedControl.ino",
+      "description": "Advanced features including dynamic threshold adjustment and statistics"
+    }
+  ],
+  "export": {
+    "include": [
+      "src/*",
+      "examples/*",
+      "library.properties",
+      "library.json",
+      "README.md",
+      "LICENSE",
+      "CHANGELOG.md"
+    ]
+  }
+}
